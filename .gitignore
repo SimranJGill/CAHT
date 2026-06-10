@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data (too large for git — download separately)
+model/data/
+*.zip
+*.tar.gz
+
+# Model checkpoints (add to Git LFS if needed)
+model/checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Logs
+model/logs/
+runs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Node
+website/node_modules/
+website/dist/
+website/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Kaggle API key
+kaggle.json
